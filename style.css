@@ -1,0 +1,107 @@
+*{
+    margin:0;
+    padding: 0;
+}
+.main_box{
+    background: url(photo.jpg);
+    height: 100vh;
+    background-size: cover;
+}
+.btn_one{
+    background-color: rgb(16, 16, 16);
+    font-weight: 700;
+    position: absolute;
+    left: 16px;
+    line-height: 60px;
+    color: white;
+    cursor: pointer;
+}
+.sidebar_menu{
+    position:fixed;
+    left: -350px;
+   height:100vh;
+   width: 300px;
+   background-color: rgba(228, 226,224, 0.1);
+   box-shadow: 0 0 6px  rgba(228, 226,224, 0.1) ;
+   transition: all 1s linear ;
+}
+.sidebar_menu .logo{
+    position: absolute;
+    width: 100%;
+    line-height: 60px;
+    box-shadow: 0 0 10px  rgba(228, 226,224, 0.1) ;
+    height: 60px;
+}
+.sidebar_menu .logo a{
+    position: absolute;
+    color: white;
+    font-size: 30px;
+    font-weight: 500;
+    left:50px;
+    text-decoration: none;
+
+}
+.btn_two{
+    
+    position: absolute;
+    left: 275px;
+    line-height: 60px;
+    font-weight: 700;
+    color: grey;
+    cursor: pointer;
+}
+.sidebar_menu .menu{
+    position: absolute;
+    width: 100%;
+    top:80px;
+}
+.sidebar_menu .menu li{
+    margin-top: 5px;
+    padding:  14px 20px;
+
+}
+.sidebar_menu .menu i, a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    
+
+}
+.sidebar_menu .menu i{
+    padding-right: 10px;
+}
+.sidebar_menu .social_media{
+    color: white;
+    opacity: 0.5;
+    position:absolute;
+    left: 25%;
+    bottom: 50px;
+   
+}
+.sidebar_menu .social_media i{
+    padding: 0 5px;}
+#check{
+    display: none;
+}
+.sidebar_menu .menu li:hover{
+box-shadow: 0 0 4px  rgba(228, 226,224, 0.1) ;
+
+}
+.btn_one i:hover{
+    font-size: 20px;
+    transition: all 0.3s linear ;
+}
+.btn_two i:hover{
+    font: 40px;
+}
+.sidebar_menu .social_media i:hover{
+    opacity:2;
+    transform: scale(1.5);
+
+}
+#check:checked~.sidebar_menu{
+    left:0;
+}
+#check:checked~.btn_one{
+    opacity:0;
+}
